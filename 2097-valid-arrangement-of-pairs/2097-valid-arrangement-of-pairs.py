@@ -1,28 +1,24 @@
 class Solution:
     def validArrangement(self, pairs: list[list[int]]) -> list[list[int]]:
         adj = defaultdict(list)
-        deg = Counter()
-
+        deg = defaultdict(int)
         for u, v in pairs:
-            adj[u].append(v)
-            deg[u] += 1
-            deg[v] -= 1
-
-        start = pairs[0][0]
-        for x, d in deg.items():
+            adj[v].append(u)
+            deg[v] += 1
+            deg[u] -= 1
+        for v, d in deg.items():
             if d == 1:
-                start = x
                 break
-
-        st = [start]
-        path = []
-
-        while st:
-            u = st[-1]
-            if adj[u]:
-                st.append(adj[u].pop())
+        ans = []
+        stack = [v]
+        prev = None
+        while stack:
+            v = stack[-1]
+            us = adj[v]
+            if us:
+                stack.append(us.pop())
+            elif prev is None:
+                prev = stack.pop()
             else:
-                path.append(st.pop())
-
-        path.reverse()
-        return list(zip(path, path[1:]))
+                ans.append((prev, prev := stack.pop()))
+        return ans
