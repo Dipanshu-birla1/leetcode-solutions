@@ -1,12 +1,15 @@
 class Solution:
-    def maxProduct(self, nums: list[int]) -> int:
-        a = sorted(nums)
-        b = sorted(map(abs, nums), reverse=True)
-
-        ans = 100000 * b[0] * b[1]
-
-        if len(nums) >= 4:
-            ans = max(ans, a[-1] * a[-2] * a[-3],
-                      a[0] * a[1] * a[-1])
-
-        return ans
+    def maxProduct(self, nums: List[int]) -> int:
+        max1 = max2 = float('-inf')
+        min1 = min2 = float('inf')
+        for n in nums:
+            if n > max1:
+                max1, max2 = n, max1
+            elif n > max2:
+                max2 = n
+            if n < min1:
+                min1, min2 = n, min1
+            elif n < min2:
+                min2 = n
+        comparison = (abs(min1 * min2), abs(min1 * max1), abs(max1 * max2))
+        return max(comparison) * pow(10, 5)
