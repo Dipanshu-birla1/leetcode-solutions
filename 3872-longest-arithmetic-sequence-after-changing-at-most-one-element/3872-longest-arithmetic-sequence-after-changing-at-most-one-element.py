@@ -1,34 +1,56 @@
 class Solution:
     def longestArithmetic(self, nums: list[int]) -> int:
         n = len(nums)
-        if n <= 2:
-            return n
+        res = 3
+        l = 0
+        prev = nums[1]
+        d = prev - nums[0]
+        r = 2
 
-        d = [nums[i + 1] - nums[i] for i in range(n - 1)]
-
-        left = [1] * (n - 1)
-        right = [1] * (n - 1)
-
-        for i in range(1, n - 1):
-            if d[i] == d[i - 1]:
-                left[i] = left[i - 1] + 1
-
-        for i in range(n - 3, -1, -1):
-            if d[i] == d[i + 1]:
-                right[i] = right[i + 1] + 1
-
-        ans = min(n, max(left) + 2)
-
-        for i in range(1, n - 1):
-            x = d[i - 1] + d[i]
-
-            if x & 1:
+        while r < n:
+            cur = nums[r]
+            d2 = cur - prev
+            if d2 == d:
+                prev = cur
+                r += 1
                 continue
 
-            diff = x // 2
-            l = left[i - 2] if i > 1 and d[i - 2] == diff else 0
-            r = right[i + 1] if i < n - 2 and d[i + 1] == diff else 0
+            two_d = d + d
+            if r + 1 < n and (nums[r + 1] - prev) == two_d:
+                i = r + 2
+                i_prev = nums[r + 1]
+                while i < n and nums[i] - i_prev == d:
+                    i_prev = nums[i]
+                    i += 1
+                if i - l > res:
+                    res = i - l
+                if i > r + 2:
+                    l = r + 1
+                    r = i
+                    prev = i_prev
+                    if n - l + 2 <= res:
+                        return res
+                    continue
+            elif l > 1 and (nums[l] - nums[l - 2]) == two_d:
+                if r - l + 2 > res:
+                    res = r - l + 2
+            else:
+                if r - l + 1 > res:
+                    res = r - l + 1
 
-            ans = max(ans, l + r + 3)
+            d = d2
+            l = r - 1
+            prev = cur
+            if n - l + 2 <= res:
+                return res
+            r += 1
 
-        return ans
+        if l > 1 and (nums[l] - nums[l - 2]) == d + d:
+            if n - l + 2 > res:
+                res = n - l + 2
+        else:
+            tail = n - l + (1 if l > 0 else 0)
+            if tail > res:
+                res = tail
+
+        return res
