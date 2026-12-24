@@ -200,6 +200,7 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 | [0009-palindrome-number](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -596,4 +597,8 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
