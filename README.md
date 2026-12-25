@@ -206,6 +206,7 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1137-n-th-tribonacci-number](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -278,6 +279,7 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
@@ -426,6 +428,7 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -467,6 +470,7 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
