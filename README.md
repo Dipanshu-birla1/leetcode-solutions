@@ -88,6 +88,7 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
@@ -119,6 +120,7 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
 ## String
 |  |
@@ -242,6 +244,7 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 | [3360-stone-removal-game](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -261,6 +264,7 @@ Consistently practice DSA, improve problem-solving, and build a strong foundatio
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Dipanshu-birla1/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting Sort
